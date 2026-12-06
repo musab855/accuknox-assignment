@@ -54,7 +54,3 @@ This is the most complex SQL query in this repository.
 - Uses `GROUP BY` with `HAVING COUNT(*) > 1` to find emails that appear more than once, sorted by count.
 - **Run:** `python SQL_duplicate_emails.py`
 - **Expected output:** `('asha@gmail.com', 2)`
-
-## AI Assistance
-
-Some code in this repository was written with help from AI tools (Claude and ChatGPT). I can explain how each part works.
