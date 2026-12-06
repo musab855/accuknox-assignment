@@ -11,7 +11,7 @@ Solutions for the AccuKnox AI Security Engineer Trainee assignment, covering Pyt
 | `task3_csv_import.py` | Imports users from `users.csv` into SQLite |
 | `users.csv` | Input data for Task 3 |
 | `SQL_duplicate_emails.py` | Most complex SQL query: finds duplicate emails using `GROUP BY` and `HAVING` |
-| `most_complex_code.py` | [NexScreen retreival pipeline] |
+| `most_complex_code.py` | NexScreen retreival pipeline |
 | `.gitignore` | Excludes generated `.db` and `.png` files |
 
 ## Setup
