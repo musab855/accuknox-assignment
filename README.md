@@ -21,6 +21,12 @@ Requires Python 3 and the `requests` and `matplotlib` packages:
 ```
 pip install requests matplotlib
 ```
+## Assignments
+
+- Assignment 1 (code): see the Files table above.
+- Assignment 2 (written answers): [docs/Musab_Salmani_Assignment2.pdf](docs/Musab_Salmani_Assignment2.pdf)
+- Assignment 3 (project): [docs/Musab_Salmani_Assignment3.pdf](docs/Musab_Salmani_Assignment3.pdf)
+
 
 ## Task 1: Books API to SQLite
 
