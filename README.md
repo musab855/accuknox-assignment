@@ -33,7 +33,7 @@ pip install requests matplotlib
 - **Data source:** Open Library Search API (`https://openlibrary.org/search.json`). No API key is needed.
 - **Assumption:** The script fetches books matching the query "dune" with a limit of 3.
 - **Storage:** One `books` table with `title`, `author`, and `year`. Multiple authors are joined into one string separated by commas.
-- **Database file:** `[book.db or books.db, check your code]`
+- **Database file:** `[book.db or books.db]`
 - **Duplicates:** `UNIQUE(title, author)` with `INSERT OR IGNORE`, so running the script again does not add duplicate rows.
 - **Run:** `python task1_books.py`
 
