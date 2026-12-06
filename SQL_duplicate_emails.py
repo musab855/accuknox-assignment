@@ -1,6 +1,6 @@
 import sqlite3
 
-conn = sqlite3.connect(":memory:")  # temporary database, nothing saved to disk
+conn = sqlite3.connect(":memory:")  
 cursor = conn.cursor()
 
 cursor.executescript("""
